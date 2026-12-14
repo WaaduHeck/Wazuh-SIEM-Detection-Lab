@@ -1,0 +1,16 @@
+# Secrets and local environment
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.ovpn
+id_rsa
+id_ed25519
+
+# Local exports / temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
